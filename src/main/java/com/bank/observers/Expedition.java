@@ -1,7 +1,7 @@
 package com.bank.observers;
 
 import com.bank.decorators.ElementTroncon;
-import com.bank.entities.Colis;
+import com.bank.model.Colis;
 
 import java.util.ArrayList;
 import java.util.List;

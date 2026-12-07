@@ -1,4 +1,4 @@
-package com.bank.entities;
+package com.bank.model;
 
 
 public class Colis {

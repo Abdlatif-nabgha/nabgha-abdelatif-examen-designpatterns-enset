@@ -1,6 +1,4 @@
-package com.bank.entities;
-
-
+package com.bank.model;
 
 public class Site {
     private final String code;

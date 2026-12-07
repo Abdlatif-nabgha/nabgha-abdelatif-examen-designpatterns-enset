@@ -1,7 +1,7 @@
 package com.bank.decorators;
 
 
-import com.bank.entities.Site;
+import com.bank.model.Site;
 
 public interface ElementTroncon {
 

@@ -8,6 +8,6 @@ public class ManutentionSpecialeDecorator extends OptionTronconDecorator{
 
     @Override
     public double calculerCout(double poidsKg) {
-        return tronconDecore.getDistanceKm() + 7.0;
+        return super.calculerCout(poidsKg) + 7.0;
     }
 }

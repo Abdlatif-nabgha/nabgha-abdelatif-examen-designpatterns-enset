@@ -1,7 +1,7 @@
 package com.bank.decorators;
 
 
-import com.bank.entities.Site;
+import com.bank.model.Site;
 
 public class OptionTronconDecorator implements ElementTroncon {
     protected final ElementTroncon tronconDecore;
@@ -13,7 +13,7 @@ public class OptionTronconDecorator implements ElementTroncon {
 
     @Override
     public double calculerCout(double poidsKg) {
-        return tronconDecore.getDistanceKm();
+        return tronconDecore.calculerCout(poidsKg);
     }
 
     @Override

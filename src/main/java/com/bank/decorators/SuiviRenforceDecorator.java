@@ -9,6 +9,6 @@ public class SuiviRenforceDecorator extends OptionTronconDecorator {
 
     @Override
     public double calculerCout(double poidsKg) {
-        return tronconDecore.getDistanceKm() + 3.0;
+        return super.calculerCout(poidsKg) + 3.0;
     }
 }
