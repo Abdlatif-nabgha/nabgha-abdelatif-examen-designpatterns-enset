@@ -1,6 +1,6 @@
 package com.bank.observers;
 
-/**
- @auther abdlatif-nabgha
-**/public interface ExpeditionObserver {
+
+public interface ExpeditionObserver {
+    void actualiser(Expedition expedition, String ancienEtat, String nouvelEtat);
 }
