@@ -23,7 +23,7 @@ public class Main {
     private static int testsReussis = 0;
     private static int testsEchoues = 0;
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         System.out.println("============================================================");
         System.out.println("   TESTS DES DESIGN PATTERNS (INDIVIDUELS + ENSEMBLE)");
         System.out.println("============================================================\n");
